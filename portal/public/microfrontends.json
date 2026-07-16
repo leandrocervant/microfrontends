@@ -1,0 +1,16 @@
+[
+  {
+    "name": "app1",
+    "label": "App 1",
+    "entry": "http://localhost:5001/remoteEntry.js",
+    "type": "module",
+    "expose": "App"
+  },
+  {
+    "name": "app2",
+    "label": "App 2",
+    "entry": "http://localhost:5002/remoteEntry.js",
+    "type": "module",
+    "expose": "App"
+  }
+]
