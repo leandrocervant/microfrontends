@@ -30,6 +30,9 @@ export default defineConfig({
           "react-dom": {
             singleton: true,
           },
+          "shared-context": {
+            singleton: true,
+          },
         },
       })
     ),

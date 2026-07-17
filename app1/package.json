@@ -16,7 +16,8 @@
     "@module-federation/vite": "^1.16.12",
     "module-federation": "^0.0.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "shared-context": "file:../shared/context-lib"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.2",
