@@ -1,5 +1,4 @@
 import { defineConfig } from "vite";
-import { VitePWA } from "vite-plugin-pwa";
 import react from "@vitejs/plugin-react";
 import { federation, createModuleFederationConfig } from "@module-federation/vite";
 
@@ -16,10 +15,6 @@ export default defineConfig({
   },
   plugins: [
     react(),
-    VitePWA({
-      registerType: "autoUpdate",
-      manifest: false,
-    }),
     federation(
       createModuleFederationConfig({
         name: "app2",
